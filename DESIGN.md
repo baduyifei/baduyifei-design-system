@@ -1,0 +1,62 @@
+# Baduyifei Design System v0.1.0
+日期：2026-12-22（北京时间）
+作者：八度易飞
+
+## 范围
+服务个人网站的五个核心模块。简约、克制、纯粹、精致、秩序。功能优先、避免装饰性堆叠。独立展示站；未修改既有网站。
+
+三个文件：index.html（展示与交互）、theme.css（唯一设计变量来源及样式）、DESIGN.md（规范和版本）。不引入构建工具与组件框架。
+
+## 1. 色彩 Color
+原始变量按 neutral、red、green、amber、blue、purple 分组（23 个候选值，深浅共用）。
+
+原始色不随模式变化。
+
+语义变量：bg、surface、surface-subtle、text、muted、border、accent、accent-hover、accent-soft、on-accent、success、warning、info、violet。
+
+使用 var(--accent) 等语义变量，不在产品中散布 HEX。
+
+浅色暖白 #FAF9F5、墨灰 #34322D、强调红 #9F332E；
+
+深色背景 #191917、正文 #F0EFEB、强调 #E9948B。
+
+具体值以 theme.css 为准。
+
+禁用状态降低透明度；
+
+键盘焦点使用 accent；
+
+颜色不能作为唯一状态信号。
+切换：在 html 上设置 data-theme="light" 或 "dark"。
+
+色板可点击复制。
+
+## 2. 字体 Typography
+系统字体：-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans SC, sans-serif。代码：ui-monospace, SFMono-Regular, Menlo, Consolas, monospace。
+H1 32px/700；H2 24px/600；H3 20px/600；H4 18px/600；H5 16px/600；H6 14px/600；标题行高 1.3。正文 16px/400/1.75；小字 14px/400/1.75；图注 12px/400/1.5；常规字间距 0。展示站的封面大标题是专用样式，非通用正文 H1。
+
+## 3. 内容排版 Content
+用语义 HTML 结构；支持 H1–H6、正文、粗斜体、删除线、链接（下划线及悬停）、无序/有序/任务列表、引用、行内代码、代码块、表格、图像、图注、分割线。引用用强调色左边框；代码块用次级背景；段落间距 16px。
+
+## 4. 布局 Layout & Spacing
+基础尺度 4/8/12/16/24/32/48/64px。文章最大宽度 720px；普通页面最大宽度 960px；移动横向边距 20px。区块 24px，章节 48px。圆角 4px；边框 1px。小屏单列、表格内容自然换行，代码横向滚动。
+
+## 5. 组件 Components
+导航、按钮（主要、次要、悬停、焦点、禁用）、标签、文章列表、卡片、分割线、页脚。按钮最小高度 40px，使用 .btn / .btn.primary；标签 .tag / .tag.accent；卡片 .card。只在必要处使用卡片及细边框，无大面积阴影。
+
+## 应用与扩展
+将 theme.css 的原始变量和语义变量复用到个人站，保留同一命名。
+
+展示页专用布局置于 CSS 的 Showcase 注释后，迁移时可排除。
+
+未来如需 Obsidian 适配，将 --bg 等映射为 Obsidian 对应 CSS 变量；
+
+Markdown 编辑器沿用内容组件；原生应用通过人工/脚本映射生成平台变量。
+
+第一版无需额外 JSON 或构建工具。
+
+## CHANGELOG
+### v0.1.0 — 2026-12-22
+- 建立五个核心视觉模块和 CSS 设计变量；提供交互色板、深浅模式、排版样张与基础组件。
+- 增加下载入口和后续平台扩展说明。
+- 初始候选规范，待现有个人网站真实验证后再调整。

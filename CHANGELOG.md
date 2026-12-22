@@ -1,0 +1,17 @@
+# BDS Changelog
+
+## [v0.1.0] — 2026-12-22
+
+### Added
+
+- 创立 Baduyifei Design System。
+- 建立五个核心模块：
+  - Color / 色彩
+  - Typography / 字体
+  - Content Styling / 内容排版
+  - Layout & Spacing / 布局与间距
+  - Components / 基础组件
+- 建立 23 个原始色彩变量及 14 个语义色。
+- 建立浅色与深色主题。
+- 提供独立设计规范展示站及交互色板。
+- 提供独立 CSS 与设计规范文档。

@@ -1,0 +1,275 @@
+<!DOCTYPE html> <html lang=zh-CN data-theme=light style><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name=description content=八度易飞的个人网站最小可行设计系统><title>Baduyifei Design System · v0.1.0</title><meta name=referrer content=no-referrer><link rel=canonical href="https://baduyifei-design-system.crispbluebell.chatgpt.site/?utm_source=chatgpt.com#colors"><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class=shell>
+<aside class=sidebar><a class=wordmark href=#top><span class=mark></span>baduyifei<span style=color:var(--accent)>.</span></a><div class=version>DESIGN SYSTEM / v0.1.0</div><div class=navlabel>Foundations</div><nav aria-label=设计规范目录><a href=#colors class>色彩 / Color</a><a href=#typography class>字体 / Typography</a><a href=#content class>排版 / Content</a><a href=#layout class>布局 / Layout</a><a href=#components class>组件 / Components</a><a href=#references class=active>版本 / Version</a></nav><div class=sidefooter>八度易飞<br>Personal design system</div></aside>
+<main id=top>
+<div class=topbar><span>视觉规范 · 基础版</span><div class=theme-control role=group aria-label=主题模式><button id=light aria-pressed=true>浅色</button><button id=dark aria-pressed=false>深色</button></div></div>
+<header class=hero><div class=eyebrow>A minimal visual language</div><h1>Baduyifei<br>Design System.</h1><p class=intro>为阅读、写作与创造而设计。以暖白、墨灰和克制的红色为基础，建立个人网站的统一视觉语言。<p class="muted small">简约 · 克制 · 纯粹 · 精致 · 秩序<div class=actions><a class="btn primary" href=theme.css download>下载 CSS</a><a class=btn href=DESIGN.md download>下载设计规范</a><a class=btn href=#colors>探索色板</a></div></header>
+<section id=colors><div class=section-head><h2>色彩系统</h2><span>Color</span></div><p class=muted>两层变量：原始色板定义色值，语义色定义用途。点击任意色块复制 HEX。所有 BDS 色值为自主设计候选值。</p>
+<div class=group><h3>中性色 · Neutral</h3><div class=swatches id=neutrals><button class=swatch type=button aria-label="复制 neutral-0 #FFFFFF"><span class=swatch-color style=background:rgb(255,255,255)></span><span class=name>neutral-0</span><span class=hex>#FFFFFF</span></button><button class=swatch type=button aria-label="复制 neutral-50 #FAF9F5"><span class=swatch-color style=background:rgb(250,249,245)></span><span class=name>neutral-50</span><span class=hex>#FAF9F5</span></button><button class=swatch type=button aria-label="复制 neutral-100 #F0EFEB"><span class=swatch-color style=background:rgb(240,239,235)></span><span class=name>neutral-100</span><span class=hex>#F0EFEB</span></button><button class=swatch type=button aria-label="复制 neutral-200 #E4E1DB"><span class=swatch-color style=background:rgb(228,225,219)></span><span class=name>neutral-200</span><span class=hex>#E4E1DB</span></button><button class=swatch type=button aria-label="复制 neutral-300 #C9C5BC"><span class=swatch-color style=background:rgb(201,197,188)></span><span class=name>neutral-300</span><span class=hex>#C9C5BC</span></button><button class=swatch type=button aria-label="复制 neutral-500 #77746D"><span class=swatch-color style=background:rgb(119,116,109)></span><span class=name>neutral-500</span><span class=hex>#77746D</span></button><button class=swatch type=button aria-label="复制 neutral-700 #4C4943"><span class=swatch-color style=background:rgb(76,73,67)></span><span class=name>neutral-700</span><span class=hex>#4C4943</span></button><button class=swatch type=button aria-label="复制 neutral-800 #34322D"><span class=swatch-color style=background:rgb(52,50,45)></span><span class=name>neutral-800</span><span class=hex>#34322D</span></button><button class=swatch type=button aria-label="复制 neutral-900 #23221F"><span class=swatch-color style=background:rgb(35,34,31)></span><span class=name>neutral-900</span><span class=hex>#23221F</span></button><button class=swatch type=button aria-label="复制 neutral-950 #191917"><span class=swatch-color style=background:rgb(25,25,23)></span><span class=name>neutral-950</span><span class=hex>#191917</span></button></div></div>
+<div class=group><h3>品牌红 · Accent</h3><div class=swatches id=reds><button class=swatch type=button aria-label="复制 red-50 #F7E5E2"><span class=swatch-color style=background:rgb(247,229,226)></span><span class=name>red-50</span><span class=hex>#F7E5E2</span></button><button class=swatch type=button aria-label="复制 red-300 #E9948B"><span class=swatch-color style=background:rgb(233,148,139)></span><span class=name>red-300</span><span class=hex>#E9948B</span></button><button class=swatch type=button aria-label="复制 red-500 #B84640"><span class=swatch-color style=background:rgb(184,70,64)></span><span class=name>red-500</span><span class=hex>#B84640</span></button><button class=swatch type=button aria-label="复制 red-700 #9F332E"><span class=swatch-color style=background:rgb(159,51,46)></span><span class=name>red-700</span><span class=hex>#9F332E</span></button><button class=swatch type=button aria-label="复制 red-900 #452521"><span class=swatch-color style=background:rgb(69,37,33)></span><span class=name>red-900</span><span class=hex>#452521</span></button></div></div>
+<div class=group><h3>辅助色 · Auxiliary</h3><div class=swatches id=aux><button class=swatch type=button aria-label="复制 green-600 #386B50"><span class=swatch-color style=background:rgb(56,107,80)></span><span class=name>green-600</span><span class=hex>#386B50</span></button><button class=swatch type=button aria-label="复制 amber-700 #8A5B19"><span class=swatch-color style=background:rgb(138,91,25)></span><span class=name>amber-700</span><span class=hex>#8A5B19</span></button><button class=swatch type=button aria-label="复制 blue-600 #2F6891"><span class=swatch-color style=background:rgb(47,104,145)></span><span class=name>blue-600</span><span class=hex>#2F6891</span></button><button class=swatch type=button aria-label="复制 purple-600 #76528E"><span class=swatch-color style=background:rgb(118,82,142)></span><span class=name>purple-600</span><span class=hex>#76528E</span></button></div></div>
+<div class=group><h3>语义色 · Semantic tokens</h3><p class="small muted">随主题切换自动映射；优先在产品中使用语义变量。<div class=mapping id=mapping><button type=button aria-label="复制 页面背景 #FAF9F5"><span class=chip style=background:rgb(250,249,245)></span><span>页面背景<br><code>--bg</code></span><code>#FAF9F5</code></button><button type=button aria-label="复制 内容表面 #FFFFFF"><span class=chip style=background:rgb(255,255,255)></span><span>内容表面<br><code>--surface</code></span><code>#FFFFFF</code></button><button type=button aria-label="复制 次级背景 #F0EFEB"><span class=chip style=background:rgb(240,239,235)></span><span>次级背景<br><code>--surface-subtle</code></span><code>#F0EFEB</code></button><button type=button aria-label="复制 正文 #34322D"><span class=chip style=background:rgb(52,50,45)></span><span>正文<br><code>--text</code></span><code>#34322D</code></button><button type=button aria-label="复制 辅助文字 #4C4943"><span class=chip style=background:rgb(76,73,67)></span><span>辅助文字<br><code>--muted</code></span><code>#4C4943</code></button><button type=button aria-label="复制 分割与边框 #E4E1DB"><span class=chip style=background:rgb(228,225,219)></span><span>分割与边框<br><code>--border</code></span><code>#E4E1DB</code></button><button type=button aria-label="复制 链接与强调 #9F332E"><span class=chip style=background:rgb(159,51,46)></span><span>链接与强调<br><code>--accent</code></span><code>#9F332E</code></button><button type=button aria-label="复制 强调悬停 #B84640"><span class=chip style=background:rgb(184,70,64)></span><span>强调悬停<br><code>--accent-hover</code></span><code>#B84640</code></button><button type=button aria-label="复制 强调背景 #F7E5E2"><span class=chip style=background:rgb(247,229,226)></span><span>强调背景<br><code>--accent-soft</code></span><code>#F7E5E2</code></button><button type=button aria-label="复制 强调上的文字 #FFFFFF"><span class=chip style=background:rgb(255,255,255)></span><span>强调上的文字<br><code>--on-accent</code></span><code>#FFFFFF</code></button><button type=button aria-label="复制 成功 #386B50"><span class=chip style=background:rgb(56,107,80)></span><span>成功<br><code>--success</code></span><code>#386B50</code></button><button type=button aria-label="复制 警告 #8A5B19"><span class=chip style=background:rgb(138,91,25)></span><span>警告<br><code>--warning</code></span><code>#8A5B19</code></button><button type=button aria-label="复制 信息 #2F6891"><span class=chip style=background:rgb(47,104,145)></span><span>信息<br><code>--info</code></span><code>#2F6891</code></button><button type=button aria-label="复制 分类 #76528E"><span class=chip style=background:rgb(118,82,142)></span><span>分类<br><code>--violet</code></span><code>#76528E</code></button></div></div>
+<div class=preview><div class=preview-head><strong>baduyifei.</strong><span class="small muted">Notes　 Projects　 About</span></div><h2>设计是关于秩序。</h2><p>好的设计让内容本身成为主角。用统一的色彩、排版和留白来表达清晰的思想。</p><span class="tag accent">Design</span> <span class=tag>Reading</span><p style=margin-top:16px><a href=#content>阅读排版示例</a></p></div>
+</section>
+<section id=typography><div class=section-head><h2>字体系统</h2><span>Typography</span></div><p class=muted>使用系统原生无衬线字体与中文回退字体，不加载未确认授权的品牌字体。正文 16px / 1.75，等宽字体用于代码。</p>
+<div class=card style=margin-bottom:16px><div class="muted small">System Sans · SF / Helvetica Neue / PingFang SC</div><div style=font-size:46px;letter-spacing:-.045em;line-height:1.4>Aa 字体与秩序</div><div class="mono small">0123456789 · The quick brown fox.</div></div>
+<div id=types><div class=type-row><div class=rule><b>H1</b>32px / 700 / 1.3</div><h1>设计与创造</h1></div><div class=type-row><div class=rule><b>H2</b>24px / 600 / 1.3</div><h2>内容与秩序</h2></div><div class=type-row><div class=rule><b>H3</b>20px / 600 / 1.3</div><h3>清晰的层次</h3></div><div class=type-row><div class=rule><b>H4</b>18px / 600 / 1.3</div><h4>细节与留白</h4></div><div class=type-row><div class=rule><b>H5</b>16px / 600 / 1.3</div><h5>次级标题</h5></div><div class=type-row><div class=rule><b>H6</b>14px / 600 / 1.3</div><h6>辅助标题</h6></div><div class=type-row><div class=rule><b>Body</b>16px / 400 / 1.75</div><p>让阅读变得自然。</p></div><div class=type-row><div class=rule><b>Small</b>14px / 400 / 1.75</div><small>文章摘要与辅助信息</small></div><div class=type-row><div class=rule><b>Caption</b>12px / 400 / 1.5</div><span style=font-size:var(--size-caption);line-height:1.5>图片说明 · 2026-12-22</span></div></div></section>
+<section id=content><div class=section-head><h2>内容排版</h2><span>Content Styling</span></div><p class=muted>以 Markdown 阅读体验为核心，以下是直接使用同一 CSS 的完整样张。</p>
+<article class="preview specimen"><div class="small muted">设计笔记 · 2026-12-22</div><h1 style=margin-top:12px>让设计从真实成果中生长</h1><p>设计规范的价值来自真实使用，而非规则数量。先解决个人网站的阅读体验，再逐步迭代。<h2>回归内容本身</h2><p>正文应当清晰、舒展。用<strong>粗体强调</strong>，用<em>斜体表达语气</em>，用<del>删除线标记修改</del>，用<a href=#colors>链接指向相关内容</a>。<blockquote>Less, but better.<br><small>— Dieter Rams</small></blockquote><h3>行动清单</h3><ul><li>保持视觉克制<li>统一布局和间距</ul><ol><li>提取实际样式<li>定义并验证规范</ol><label><input type=checkbox checked value=on> 确定视觉方向</label><br><label><input type=checkbox value=on> 验证真实页面</label><h3>代码和数据</h3><p>行内代码 <code>--accent</code> 是语义色变量。<pre><code>.article {
+  max-width: var(--reading-width);
+  color: var(--text);
+  line-height: var(--leading-body);
+}</code></pre><table><thead><tr><th>属性<th>数值<th>用途<tbody><tr><td>正文<td>16px<td>阅读<tr><td>行高<td>1.75<td>中英文混排</table><figure style="margin:24px 0"><div style="height:100px;background:var(--surface-subtle);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;gap:4px;border-radius:var(--radius)" role=img aria-label="BDS 色彩图示"><span style=width:22%;height:64%;background:var(--neutral-300)></span><span style=width:22%;height:64%;background:var(--neutral-700)></span><span style=width:22%;height:64%;background:var(--accent)></span></div><figcaption>图注：中性色与强调色的组合示例。</figcaption></figure><hr><p class="small muted">注：当前内容仅用于展示排版。</p></article></section>
+<section id=layout><div class=section-head><h2>布局与间距</h2><span>Layout &amp; Spacing</span></div><p class=muted>以 4px 为基础单位。内容优先，不引入复杂栅格。<div class=layout-grid><div><h3>间距标尺</h3><div id=spacing><div class=spacing-row><span class="mono small">4px</span><div class=spacebar style=width:calc(var(--space-4)*2)></div></div><div class=spacing-row><span class="mono small">8px</span><div class=spacebar style=width:calc(var(--space-8)*2)></div></div><div class=spacing-row><span class="mono small">12px</span><div class=spacebar style=width:calc(var(--space-12)*2)></div></div><div class=spacing-row><span class="mono small">16px</span><div class=spacebar style=width:calc(var(--space-16)*2)></div></div><div class=spacing-row><span class="mono small">24px</span><div class=spacebar style=width:calc(var(--space-24)*2)></div></div><div class=spacing-row><span class="mono small">32px</span><div class=spacebar style=width:calc(var(--space-32)*2)></div></div><div class=spacing-row><span class="mono small">48px</span><div class=spacebar style=width:calc(var(--space-48)*2)></div></div><div class=spacing-row><span class="mono small">64px</span><div class=spacebar style=width:calc(var(--space-64)*2)></div></div></div></div><div><h3>阅读布局</h3><div class=layout-diagram><div class=layout-frame><i></i><i></i><i style=width:86%></i><i style=width:72%></i></div><p class="small muted" style=text-align:center;margin:0>720px max · 左右留白</p></div></div></div><table style=margin-top:24px><tbody><tr><th>文章宽度<td>720px<th>普通页面<td>960px<tr><th>手机页边距<td>20px<th>段落间距<td>16px<tr><th>区块间距<td>24px<th>章节间距<td>48px<tr><th>默认圆角<td>4px<th>边框<td>1px</table></section>
+<section id=components><div class=section-head><h2>基础组件</h2><span>Components</span></div><p class=muted>仅保留个人网站所需的七类组件。统一边框、状态与交互。<div class=group><h3>导航 · Navigation</h3><div class=preview-head><strong>baduyifei.</strong><nav class=cluster><a href=#top>Home</a><a href=#content>Notes</a><a href=#references>About</a></nav></div></div><div class=group><h3>按钮 · Buttons</h3><div class=cluster><button class="btn primary" data-demo=主按钮>Primary</button><button class=btn data-demo=次要按钮>Secondary</button><button class=btn disabled>Disabled</button><a href=#layout>Text link</a></div></div><div class=group><h3>标签 · Tags</h3><div class=cluster><span class="tag accent">Design</span><span class=tag>Technology</span><span class=tag>Life</span></div></div><div class=group><h3>文章列表 · Article list</h3><ul class=article-list><li><a href=#content>让设计从真实成果中生长</a><span class="small muted">2026-12-22</span><li><a href=#typography>字体与秩序</a><span class="small muted">2026-12-21</span></ul></div><div class=group><h3>卡片 · Card</h3><div class=card><h3>Personal Theme</h3><p class=muted>统一的色彩、内容与间距，让作品保持一致。</p><a href=#top>查看设计规范</a></div></div><div class=group><h3>分割线与页脚 · Divider &amp; Footer</h3><hr><span class="small muted">© 2026 八度易飞 · v0.1.0</span></div></section>
+<section id=references class=references><div class=section-head><h2>版本</h2><span>Version</span></div><h3 style=margin-top:32px>v0.1.0 · 2026-12-22</h3><p>基础版：五个模块、原生 CSS 变量、浅深模式、交互色板、规范文档。未来按真实需求添加 Obsidian、Markdown 编辑器与原生 App 变量映射；尚未适配这些平台，也未改动现有个人网站。<div class=actions><a class=btn href=theme.css download>theme.css</a><a class=btn href=DESIGN.md download>DESIGN.md</a></div></section>
+<footer>Baduyifei Design System · v0.1.0 · 基础版</footer>
+</main></div><div id=toast class=toast role=status aria-live=polite></div>
+
+<!-- BDS v0.1.0: reconstructed native interactions -->
+
+<script id="bds-native-interactions">
+(() => {
+    "use strict";
+
+    const root = document.documentElement;
+    const light = document.getElementById("light");
+    const dark = document.getElementById("dark");
+    const toast = document.getElementById("toast");
+
+    const semanticTokens = {
+        "页面背景": "--bg",
+        "内容表面": "--surface",
+        "次级背景": "--surface-subtle",
+        "正文": "--text",
+        "辅助文字": "--muted",
+        "分割与边框": "--border",
+        "链接与强调": "--accent",
+        "强调悬停": "--accent-hover",
+        "强调背景": "--accent-soft",
+        "强调上的文字": "--on-accent",
+        "成功": "--success",
+        "警告": "--warning",
+        "信息": "--info",
+        "分类": "--violet"
+    };
+
+    let toastTimer;
+
+    function notify(message) {
+        clearTimeout(toastTimer);
+        toast.textContent = message;
+        toast.classList.add("visible");
+
+        toastTimer = setTimeout(() => {
+            toast.classList.remove("visible");
+        }, 1800);
+    }
+
+    function toHex(value) {
+        value = value.trim();
+
+        if (/^#[0-9a-f]{6}$/i.test(value)) {
+            return value.toUpperCase();
+        }
+
+        if (/^#[0-9a-f]{3}$/i.test(value)) {
+            return "#" + value.slice(1)
+                .split("")
+                .map(c => c + c)
+                .join("")
+                .toUpperCase();
+        }
+
+        const rgb = value.match(
+            /^rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)/
+        );
+
+        if (rgb) {
+            return "#" + rgb.slice(1, 4)
+                .map(n => Number(n).toString(16).padStart(2, "0"))
+                .join("")
+                .toUpperCase();
+        }
+
+        return null;
+    }
+
+    function semanticInfo(button) {
+        const label = button.getAttribute("aria-label") || "";
+        const match = label.match(/^复制\s+(.+?)\s+(#[0-9a-f]{6})$/i);
+
+        if (!match || !semanticTokens[match[1]]) {
+            return null;
+        }
+
+        return {
+            name: match[1],
+            oldHex: match[2].toUpperCase(),
+            token: semanticTokens[match[1]]
+        };
+    }
+
+    function tokenHex(token) {
+        return toHex(
+            getComputedStyle(root).getPropertyValue(token)
+        );
+    }
+
+    function updateSemanticColors() {
+        document.querySelectorAll("button[aria-label]")
+            .forEach(button => {
+                const info = semanticInfo(button);
+
+                if (!info) return;
+
+                const hex = tokenHex(info.token);
+
+                if (!hex) return;
+
+                const elements = [
+                    button,
+                    ...button.querySelectorAll("[style]")
+                ];
+
+                elements.forEach(el => {
+                    const old = toHex(
+                        el.style.backgroundColor || ""
+                    );
+
+                    if (old === info.oldHex) {
+                        el.style.backgroundColor = hex;
+                    }
+                });
+
+                const walker = document.createTreeWalker(
+                    button,
+                    NodeFilter.SHOW_TEXT
+                );
+
+                let node;
+
+                while ((node = walker.nextNode())) {
+                    node.nodeValue = node.nodeValue.replace(
+                        new RegExp(info.oldHex, "gi"),
+                        hex
+                    );
+                }
+
+                button.setAttribute(
+                    "aria-label",
+                    `复制 ${info.name} ${hex}`
+                );
+            });
+    }
+
+    function setTheme(theme) {
+        if (!["light", "dark"].includes(theme)) return;
+
+        root.dataset.theme = theme;
+
+        light.setAttribute(
+            "aria-pressed",
+            String(theme === "light")
+        );
+
+        dark.setAttribute(
+            "aria-pressed",
+            String(theme === "dark")
+        );
+
+        updateSemanticColors();
+
+        try {
+            localStorage.setItem("bds-v0.1.0-theme", theme);
+        } catch (_) {}
+    }
+
+    async function copyColor(hex) {
+        try {
+            if (!navigator.clipboard ||
+                !navigator.clipboard.writeText) {
+                throw new Error("Clipboard API unavailable");
+            }
+
+            await navigator.clipboard.writeText(hex);
+        } catch (_) {
+            const field = document.createElement("textarea");
+            const previousFocus = document.activeElement;
+
+            field.value = hex;
+            field.style.position = "fixed";
+            field.style.opacity = "0";
+
+            document.body.appendChild(field);
+            field.select();
+
+            let copied = false;
+
+            try {
+                copied = document.execCommand("copy");
+            } catch (_) {
+                copied = false;
+            } finally {
+                field.remove();
+                previousFocus?.focus();
+            }
+
+            if (!copied) {
+                notify("复制失败：" + hex);
+                return;
+            }
+        }
+
+        notify("已复制 " + hex);
+    }
+
+    light.addEventListener("click", () => setTheme("light"));
+    dark.addEventListener("click", () => setTheme("dark"));
+
+    document.addEventListener("click", event => {
+        const button = event.target.closest("button");
+
+        if (!button || button.disabled) return;
+
+        const info = semanticInfo(button);
+
+        if (info) {
+            const hex = tokenHex(info.token);
+            if (hex) copyColor(hex);
+            return;
+        }
+
+        if (button.classList.contains("swatch")) {
+            const label = button.getAttribute("aria-label") || "";
+            const text = button.querySelector(".hex")?.textContent || "";
+            const match = (text + " " + label).match(/#[0-9a-f]{6}/i);
+
+            if (match) copyColor(match[0].toUpperCase());
+            return;
+        }
+
+        if (button.dataset.demo) {
+            notify("已点击" + button.dataset.demo);
+        }
+    });
+
+    let initialTheme = root.dataset.theme || "light";
+
+    try {
+        const saved = localStorage.getItem("bds-v0.1.0-theme");
+
+        if (saved === "light" || saved === "dark") {
+            initialTheme = saved;
+        }
+    } catch (_) {}
+
+    setTheme(initialTheme);
+})();
+</script>
+
+</body>
+</html>
