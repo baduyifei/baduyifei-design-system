@@ -107,3 +107,88 @@ footer{padding-top:28px;color:var(--muted);font-size:14px}
   --palette-blue: #6A9BCC;
   --palette-purple: #9B8BC7;
 }
+
+/* BDS v0.2.0 Stage 02 — Minimal Color Architecture */
+/* Historical representative time: 2026-12-23 11:35:59 UTC+8 */
+/* Reconstructed values are explicitly marked. */
+
+:root {
+  --bds-color-bg-light: #F8F8F7; /* confirmed */
+  --bds-color-bg-dark: #292824; /* reconstructed */
+  --bds-color-bg-2-light: #EFEFEC; /* reconstructed */
+  --bds-color-bg-2-dark: #33322E; /* reconstructed */
+  --bds-color-ui-light: #E3E2DE; /* reconstructed */
+  --bds-color-ui-dark: #3E3D38; /* reconstructed */
+  --bds-color-ui-2-light: #D5D4CF; /* reconstructed */
+  --bds-color-ui-2-dark: #4C4A45; /* reconstructed */
+  --bds-color-ui-3-light: #C4C2BC; /* reconstructed */
+  --bds-color-ui-3-dark: #5E5C55; /* reconstructed */
+  --bds-color-tx-3-light: #9B9992; /* reconstructed */
+  --bds-color-tx-3-dark: #85827A; /* reconstructed */
+  --bds-color-tx-2-light: #706E68; /* reconstructed */
+  --bds-color-tx-2-dark: #C4C2BC; /* reconstructed */
+  --bds-color-tx-light: #292824; /* reconstructed */
+  --bds-color-tx-dark: #EFEFEC; /* reconstructed */
+  --bds-color-red-soft: #C76B6B; /* reconstructed */
+  --bds-color-red-deep: #A04747; /* reconstructed */
+  --bds-color-orange-soft: #D97757; /* confirmed */
+  --bds-color-orange-deep: #A54D32; /* reconstructed */
+  --bds-color-yellow-soft: #C9AC68; /* reconstructed */
+  --bds-color-yellow-deep: #8A6B29; /* reconstructed */
+  --bds-color-green-soft: #788C5D; /* confirmed */
+  --bds-color-green-deep: #52683B; /* reconstructed */
+  --bds-color-cyan-soft: #6E9E96; /* reconstructed */
+  --bds-color-cyan-deep: #39736B; /* reconstructed */
+  --bds-color-blue-soft: #6A9BCC; /* confirmed */
+  --bds-color-blue-deep: #376C9F; /* reconstructed */
+  --bds-color-purple-soft: #9B8BC7; /* confirmed */
+  --bds-color-purple-deep: #6E5B9E; /* reconstructed */
+  --bds-color-magenta-soft: #C58FA6; /* reconstructed */
+  --bds-color-magenta-deep: #995573; /* reconstructed */
+  --bds-color-brown-soft: #A2846B; /* reconstructed */
+  --bds-color-brown-deep: #795C44; /* reconstructed */
+}
+
+/* Scoped historical palette preview */
+
+#minimal-color-architecture .bds-theme-preview {
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 4px;
+  border: 1px solid var(--preview-ui);
+  background: var(--preview-bg);
+  color: var(--preview-tx);
+}
+
+#minimal-color-architecture .bds-preview-light {
+  --preview-bg: var(--bds-color-bg-light);
+  --preview-ui: var(--bds-color-ui-light);
+  --preview-tx: var(--bds-color-tx-light);
+}
+
+#minimal-color-architecture .bds-preview-dark {
+  --preview-bg: var(--bds-color-bg-dark);
+  --preview-ui: var(--bds-color-ui-dark);
+  --preview-tx: var(--bds-color-tx-dark);
+}
+
+#minimal-color-architecture .bds-theme-preview h4 {
+  color: var(--preview-tx);
+}
+
+#minimal-color-architecture .bds-theme-preview .swatch {
+  color: var(--preview-tx);
+  background: var(--preview-bg);
+  border-color: var(--preview-ui);
+}
+
+#minimal-color-architecture .bds-theme-preview .name,
+#minimal-color-architecture .bds-theme-preview .hex {
+  color: var(--preview-tx);
+}
+
+#minimal-color-architecture .bds-source-status {
+  display: block;
+  font-size: 11px;
+  opacity: .8;
+}

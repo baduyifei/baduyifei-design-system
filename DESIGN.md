@@ -79,3 +79,51 @@ Markdown 编辑器沿用内容组件；原生应用通过人工/脚本映射生�
 
 本阶段不代表 v0.2.0 最终版本。
 Token 命名及代码实现为后续整理形成。
+
+## v0.2.0 · Stage 02 — Minimal Color Architecture
+
+历史代表时间：2026-12-23 11:35:59 UTC+8。
+
+### Architecture
+
+- 8 个基础中性色角色。
+- 9 种强调色，每种包含 Soft / Deep 两个变体。
+- 中性色提供 Light / Dark 两套映射。
+- 共 34 条色彩映射记录。
+- 5 条已确认色值，29 条参考重建值。
+
+### Neutral Colors
+
+| Role | Light | Evidence | Dark | Evidence |
+|---|---|---|---|---|
+| `bg` | `#F8F8F7` | Confirmed | `#292824` | Reconstructed |
+| `bg-2` | `#EFEFEC` | Reconstructed | `#33322E` | Reconstructed |
+| `ui` | `#E3E2DE` | Reconstructed | `#3E3D38` | Reconstructed |
+| `ui-2` | `#D5D4CF` | Reconstructed | `#4C4A45` | Reconstructed |
+| `ui-3` | `#C4C2BC` | Reconstructed | `#5E5C55` | Reconstructed |
+| `tx-3` | `#9B9992` | Reconstructed | `#85827A` | Reconstructed |
+| `tx-2` | `#706E68` | Reconstructed | `#C4C2BC` | Reconstructed |
+| `tx` | `#292824` | Reconstructed | `#EFEFEC` | Reconstructed |
+
+### Accent Colors
+
+| Color | Soft | Evidence | Deep | Evidence |
+|---|---|---|---|---|
+| red | `#C76B6B` | Reconstructed | `#A04747` | Reconstructed |
+| orange | `#D97757` | Confirmed | `#A54D32` | Reconstructed |
+| yellow | `#C9AC68` | Reconstructed | `#8A6B29` | Reconstructed |
+| green | `#788C5D` | Confirmed | `#52683B` | Reconstructed |
+| cyan | `#6E9E96` | Reconstructed | `#39736B` | Reconstructed |
+| blue | `#6A9BCC` | Confirmed | `#376C9F` | Reconstructed |
+| purple | `#9B8BC7` | Confirmed | `#6E5B9E` | Reconstructed |
+| magenta | `#C58FA6` | Reconstructed | `#995573` | Reconstructed |
+| brown | `#A2846B` | Reconstructed | `#795C44` | Reconstructed |
+
+### Implementation Boundary
+
+- 本阶段保留创始版本原有语义色和组件样式。
+- 新架构作为独立色板及主题预览提供。
+- `--bds-color-*` 为色彩 Design Tokens 的命名前缀。
+- 参考重建值主要依据相邻后续版本。
+- 不将参考重建值冒充为原始历史色值。
+- 尚未引入后续版本的九角色编号及正式色彩名称。
