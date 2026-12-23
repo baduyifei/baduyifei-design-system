@@ -1,4 +1,4 @@
-# Baduyifei Design System v0.7.0
+# Baduyifei Design System v0.8.0
 
 Minimum Viable Design System · 最小可行设计系统
 
@@ -41,7 +41,21 @@ Humanistic Minimalism · 人文极简主义
 4px 基础单位，尺度 4/8/12/16/24/32/48/64px。组件内优先 8–16px，区块间优先 24–48px。
 
 ## 4. Shape / 形状（建议基线）
-圆角 4/8/12px 与胶囊形；边框 1px；默认不使用阴影。装饰分隔线可用 ui-2，必要控件边界用 tx-2。
+圆角 0/4/8/12px 与胶囊形；边框 1px；默认不使用阴影。装饰分隔线可用 ui-2，必要控件边界用 tx-2。
+
+### Radius Tokens / 圆角令牌
+
+| Token | 数值 | 用途 |
+|---|---:|---|
+| `--radius-none` | 0px | 无圆角 |
+| `--radius-sm` | 4px | 小圆角 |
+| `--radius-md` | 8px | 中圆角 |
+| `--radius-lg` | 12px | 大圆角 |
+| `--radius-full` | 999px | 完全圆角 |
+
+统一通过 Radius Tokens 管理圆角。
+无需圆角的组件使用 `--radius-none`。
+原有四个圆角等级保持不变。
 
 ## 5. Components / 基础组件（建议基线）
 按钮（主、次、禁用、焦点）、链接、输入框、卡片、分隔线。主按钮使用 tx-3/bg-1；键盘焦点可见。错误状态需同时提供文字，不能只靠颜色。组件示例不是完整生产级组件库。

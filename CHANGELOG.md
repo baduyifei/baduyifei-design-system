@@ -1,5 +1,23 @@
 # BDS Changelog
 
+## [v0.8.0] — 2026-12-23
+
+### Added
+
+- 新增 `--radius-none: 0px` 圆角令牌。
+- 将无圆角正式纳入 Radius Tokens 规范。
+- 圆角展示区新增 0px 示例。
+
+### Changed
+
+- 圆角令牌由四级扩展为五级。
+
+### Unchanged
+
+- 保留 4px、8px、12px、999px 圆角等级。
+- 保留现有 Elevation Tokens 与阴影等级。
+- 保留现有色彩、字体、间距及主题映射。
+
 ## [v0.7.0] — 2026-12-23
 
 ### Added
