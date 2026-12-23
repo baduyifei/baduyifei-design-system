@@ -99,3 +99,11 @@ footer{padding-top:28px;color:var(--muted);font-size:14px}
 @media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--border);padding:20px var(--page-gutter)}.sidebar nav{display:flex;flex-wrap:wrap;gap:4px}.sidebar nav a{padding:5px 8px;border-left:0;border-bottom:2px solid transparent}.navlabel,.sidefooter{display:none}.version{margin:4px 0 14px}.topbar{margin-bottom:28px}main{padding:24px var(--page-gutter) 48px}}
 @media(max-width:520px){.mapping,.layout-grid{grid-template-columns:1fr}.type-row{grid-template-columns:90px 1fr;gap:12px}.preview{padding:16px}.topbar{align-items:flex-start}.hero h1{font-size:44px}.swatches{grid-template-columns:repeat(3,minmax(0,1fr))}.article-list li{flex-wrap:wrap}.section-head h2{font-size:26px}th,td{padding:8px 5px}.theme-control button{padding:4px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+
+/* BDS v0.2.0 Stage 01 — Initial Color Palette */
+:root {
+  --palette-orange: #D97757;
+  --palette-green: #788C5D;
+  --palette-blue: #6A9BCC;
+  --palette-purple: #9B8BC7;
+}
