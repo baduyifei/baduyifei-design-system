@@ -1,5 +1,31 @@
 # BDS Changelog
 
+## [v0.4.0] — 2026-12-23
+
+### Added
+
+- 建立九个强调色的正式中英文名称。
+- 朱砂红 / Cinnabar Red。
+- 陶土橙 / Terracotta Orange。
+- 燕麦黄 / Oat Yellow。
+- 苔藓绿 / Moss Green。
+- 雾松青 / Mist Pine Teal。
+- 雾霭蓝 / Mist Blue。
+- 薰衣草紫 / Lavender Purple。
+- 蔷薇粉 / Rose Pink。
+- 咖啡棕 / Coffee Brown。
+- 新增正式命名展示区及 18 个可复制色块。
+
+### Unchanged
+
+- 9 个基础中性色角色。
+- 9 个强调色类别。
+- 36 条色彩映射。
+- 每主题 27 个语义映射。
+- 全部历史 HEX 和底层色彩 Token。
+- Light / Dark 双主题映射规则。
+- tx-1 为主要文字，tx-3 为弱化文字。
+
 ## [v0.3.0] — 2026-12-23
 
 ### Added

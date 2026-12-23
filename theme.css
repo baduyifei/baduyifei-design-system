@@ -367,3 +367,72 @@ footer{padding-top:28px;color:var(--muted);font-size:14px}
   background: var(--bds-v03-bg-2-dark);
   border-color: var(--bds-v03-ui-1-dark);
 }
+
+/* BDS v0.4.0 — Accent Color Naming */
+/* Historical representative time: 2026-12-23 13:33:00 UTC+8 */
+/* Existing v0.3.0 color tokens remain unchanged. */
+
+#accent-color-naming {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--bds-v03-ui-1);
+  border-radius: 4px;
+  background: var(--bds-v03-bg-1);
+  color: var(--bds-v03-tx-1);
+}
+
+#accent-color-naming h3,
+#accent-color-naming h4 {
+  color: var(--bds-v03-tx-1);
+}
+
+#accent-color-naming .bds-v04-note {
+  font-size: 12px;
+  color: var(--bds-v03-tx-2);
+}
+
+#accent-color-naming .bds-v04-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(min(100%, 240px), 1fr)
+  );
+  gap: 12px;
+  margin-top: 16px;
+}
+
+#accent-color-naming .bds-v04-color {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--bds-v03-ui-1);
+  border-radius: 4px;
+  background: var(--bds-v03-bg-2);
+}
+
+#accent-color-naming .bds-v04-color h4 {
+  margin: 0 0 4px;
+}
+
+#accent-color-naming .bds-v04-english {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--bds-v03-tx-2);
+}
+
+#accent-color-naming .bds-v04-variants {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+#accent-color-naming .swatch {
+  width: 100%;
+  min-width: 0;
+  background: var(--bds-v03-bg-1);
+  border-color: var(--bds-v03-ui-1);
+  color: var(--bds-v03-tx-1);
+}
+
+#accent-color-naming .name,
+#accent-color-naming .hex {
+  color: var(--bds-v03-tx-1);
+}

@@ -182,3 +182,39 @@ Token 命名及代码实现为后续整理形成。
 - 新语义映射应用于 v0.3.0 展示区。
 - 全站旧组件迁移不在本次重建范围内。
 - 原始完整源码尚未找回。
+
+## v0.4.0 — Accent Color Naming
+
+历史代表时间：2026-12-23 13:33:00 UTC+8。
+
+### Official Accent Color Names
+
+| Identifier | 中文名称 | English Name | Soft | Deep |
+|---|---|---|---|---|
+| `red` | 朱砂红 | Cinnabar Red | `#C76B6B` | `#A04747` |
+| `orange` | 陶土橙 | Terracotta Orange | `#D97757` | `#A54D32` |
+| `yellow` | 燕麦黄 | Oat Yellow | `#C9AC68` | `#8A6B29` |
+| `green` | 苔藓绿 | Moss Green | `#788C5D` | `#52683B` |
+| `cyan` | 雾松青 | Mist Pine Teal | `#6E9E96` | `#39736B` |
+| `blue` | 雾霭蓝 | Mist Blue | `#6A9BCC` | `#376C9F` |
+| `purple` | 薰衣草紫 | Lavender Purple | `#9B8BC7` | `#6E5B9E` |
+| `magenta` | 蔷薇粉 | Rose Pink | `#C58FA6` | `#995573` |
+| `brown` | 咖啡棕 | Coffee Brown | `#A2846B` | `#795C44` |
+
+### Naming Principles
+
+- 建立九个强调色的正式中英文名称。
+- 正式名称用于设计规范与色彩展示。
+- 保留 v0.3.0 的工程标识及底层 Token。
+- Soft / Deep 色值保持不变。
+- Light / Dark 语义映射保持不变。
+- 基础中性色命名不属于本阶段范围。
+
+### Implementation Boundary
+
+- 新增强调色命名展示区。
+- 继续使用 bds-v03 色彩 Token。
+- 不创建新的底层色彩值。
+- 不修改任何既有 HEX。
+- 原始完整源码尚未找回。
+- 当前实现依据历史命名记录重建。
