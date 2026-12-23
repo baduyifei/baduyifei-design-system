@@ -436,3 +436,73 @@ footer{padding-top:28px;color:var(--muted);font-size:14px}
 #accent-color-naming .hex {
   color: var(--bds-v03-tx-1);
 }
+
+
+/* BDS v0.5.0 — Neutral Color Naming
+ * 微暖白 / Warm White / #F8F8F7
+ * 素纸白 / Paper White / #EFEFEC
+ * 陶泥白 / Clay White / #E8E7E3
+ * 薄雾灰 / Mist Gray / #E3E2DE
+ * 亚麻灰 / Linen Gray / #D5D4CF
+ * 砂岩灰 / Sandstone Gray / #C4C2BC
+ * 烟尘灰 / Ash Gray / #9B9992
+ * 浮尘灰 / Dust Gray / #85827A
+ * 石墨灰 / Graphite Gray / #706E68
+ * 岩石灰 / Stone Gray / #5E5C55
+ * 深烟灰 / Deep Smoke Gray / #4C4A45
+ * 深砾灰 / Dark Gravel Gray / #3E3D38
+ * 深石灰 / Dark Stone Gray / #393833
+ * 深墨灰 / Deep Ink Gray / #33322E
+ * 炭墨黑 / Charcoal Black / #292824
+ */
+
+.bds-neutral-naming {
+    max-width: 960px;
+    margin: 48px auto;
+    padding: 24px;
+    color: inherit;
+}
+
+.bds-neutral-name-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(140px, 1fr)
+    );
+    gap: 16px;
+}
+
+.bds-neutral-name-swatch {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.bds-neutral-name-color {
+    display: block;
+    width: 100%;
+    height: 64px;
+    border-radius: 4px;
+}
+
+.bds-neutral-name-swatch span,
+.bds-neutral-name-swatch code {
+    font-size: 12px;
+}
+
+.bds-neutral-name-swatch:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+#neutral-copy-status {
+    min-height: 24px;
+    font-size: 14px;
+}

@@ -218,3 +218,38 @@ Token 命名及代码实现为后续整理形成。
 - 不修改任何既有 HEX。
 - 原始完整源码尚未找回。
 - 当前实现依据历史命名记录重建。
+
+---
+
+## BDS v0.5.0 — Neutral Color Naming
+
+历史代表时间：2026-12-23T13:45:00+08:00
+
+正式确定 15 个基础中性色名称。
+
+| 中文名称 | English Name | HEX |
+|---|---|---|
+| 微暖白 | Warm White | `#F8F8F7` |
+| 素纸白 | Paper White | `#EFEFEC` |
+| 陶泥白 | Clay White | `#E8E7E3` |
+| 薄雾灰 | Mist Gray | `#E3E2DE` |
+| 亚麻灰 | Linen Gray | `#D5D4CF` |
+| 砂岩灰 | Sandstone Gray | `#C4C2BC` |
+| 烟尘灰 | Ash Gray | `#9B9992` |
+| 浮尘灰 | Dust Gray | `#85827A` |
+| 石墨灰 | Graphite Gray | `#706E68` |
+| 岩石灰 | Stone Gray | `#5E5C55` |
+| 深烟灰 | Deep Smoke Gray | `#4C4A45` |
+| 深砾灰 | Dark Gravel Gray | `#3E3D38` |
+| 深石灰 | Dark Stone Gray | `#393833` |
+| 深墨灰 | Deep Ink Gray | `#33322E` |
+| 炭墨黑 | Charcoal Black | `#292824` |
+
+
+### Historical Constraints
+
+- 保留 v0.4.0 的九个强调色正式名称。
+- 保留全部历史 HEX 与已有 Design Tokens。
+- 保留 v0.3.0 的历史文字角色语义。
+- 不提前引入 v0.6.0 的九角色收敛方案。
+- 本版本依据早期设计记录整理形成。

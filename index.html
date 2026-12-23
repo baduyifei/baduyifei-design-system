@@ -3,7 +3,7 @@
 </head>
 <body>
 <div class=shell>
-<aside class=sidebar><a class=wordmark href=#top><span class=mark></span>baduyifei<span style=color:var(--accent)>.</span></a><div class=version>DESIGN SYSTEM / v0.4.0</div><div class=navlabel>Foundations</div><nav aria-label=设计规范目录><a href=#colors class>色彩 / Color</a><a href=#typography class>字体 / Typography</a><a href=#content class>排版 / Content</a><a href=#layout class>布局 / Layout</a><a href=#components class>组件 / Components</a><a href=#references class=active>版本 / Version</a></nav><div class=sidefooter>八度易飞<br>Personal design system</div></aside>
+<aside class=sidebar><a class=wordmark href=#top><span class=mark></span>baduyifei<span style=color:var(--accent)>.</span></a><div class=version>DESIGN SYSTEM / v0.5.0</div><div class=navlabel>Foundations</div><nav aria-label=设计规范目录><a href=#colors class>色彩 / Color</a><a href=#typography class>字体 / Typography</a><a href=#content class>排版 / Content</a><a href=#layout class>布局 / Layout</a><a href=#components class>组件 / Components</a><a href=#references class=active>版本 / Version</a></nav><div class=sidefooter>八度易飞<br>Personal design system</div></aside>
 <main id=top>
 <div class=topbar><span>视觉规范 · 基础版</span><div class=theme-control role=group aria-label=主题模式><button id=light aria-pressed=true>浅色</button><button id=dark aria-pressed=false>深色</button></div></div>
 <header class=hero><div class=eyebrow>A minimal visual language</div><h1>Baduyifei<br>Design System.</h1><p class=intro>为阅读、写作与创造而设计。以暖白、墨灰和克制的红色为基础，建立个人网站的统一视觉语言。<p class="muted small">简约 · 克制 · 纯粹 · 精致 · 秩序<div class=actions><a class="btn primary" href=theme.css download>下载 CSS</a><a class=btn href=DESIGN.md download>下载设计规范</a><a class=btn href=#colors>探索色板</a></div></header>
@@ -470,6 +470,245 @@
     } catch (_) {}
 
     setTheme(initialTheme);
+})();
+</script>
+
+
+<section id="neutral-color-naming"
+         class="bds-neutral-naming">
+    <header>
+        <p>BDS / v0.5.0</p>
+        <h2>基础中性色正式命名</h2>
+        <p>Neutral Color Naming</p>
+        <p>15 个历史中性色名称，全部保留原有 HEX。</p>
+    </header>
+    <div class="bds-neutral-name-grid">
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#F8F8F7"
+                aria-label="复制 微暖白 #F8F8F7">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#F8F8F7"></span>
+            <strong>微暖白</strong>
+            <span>Warm White</span>
+            <code>#F8F8F7</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#EFEFEC"
+                aria-label="复制 素纸白 #EFEFEC">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#EFEFEC"></span>
+            <strong>素纸白</strong>
+            <span>Paper White</span>
+            <code>#EFEFEC</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#E8E7E3"
+                aria-label="复制 陶泥白 #E8E7E3">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#E8E7E3"></span>
+            <strong>陶泥白</strong>
+            <span>Clay White</span>
+            <code>#E8E7E3</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#E3E2DE"
+                aria-label="复制 薄雾灰 #E3E2DE">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#E3E2DE"></span>
+            <strong>薄雾灰</strong>
+            <span>Mist Gray</span>
+            <code>#E3E2DE</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#D5D4CF"
+                aria-label="复制 亚麻灰 #D5D4CF">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#D5D4CF"></span>
+            <strong>亚麻灰</strong>
+            <span>Linen Gray</span>
+            <code>#D5D4CF</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#C4C2BC"
+                aria-label="复制 砂岩灰 #C4C2BC">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#C4C2BC"></span>
+            <strong>砂岩灰</strong>
+            <span>Sandstone Gray</span>
+            <code>#C4C2BC</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#9B9992"
+                aria-label="复制 烟尘灰 #9B9992">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#9B9992"></span>
+            <strong>烟尘灰</strong>
+            <span>Ash Gray</span>
+            <code>#9B9992</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#85827A"
+                aria-label="复制 浮尘灰 #85827A">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#85827A"></span>
+            <strong>浮尘灰</strong>
+            <span>Dust Gray</span>
+            <code>#85827A</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#706E68"
+                aria-label="复制 石墨灰 #706E68">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#706E68"></span>
+            <strong>石墨灰</strong>
+            <span>Graphite Gray</span>
+            <code>#706E68</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#5E5C55"
+                aria-label="复制 岩石灰 #5E5C55">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#5E5C55"></span>
+            <strong>岩石灰</strong>
+            <span>Stone Gray</span>
+            <code>#5E5C55</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#4C4A45"
+                aria-label="复制 深烟灰 #4C4A45">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#4C4A45"></span>
+            <strong>深烟灰</strong>
+            <span>Deep Smoke Gray</span>
+            <code>#4C4A45</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#3E3D38"
+                aria-label="复制 深砾灰 #3E3D38">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#3E3D38"></span>
+            <strong>深砾灰</strong>
+            <span>Dark Gravel Gray</span>
+            <code>#3E3D38</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#393833"
+                aria-label="复制 深石灰 #393833">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#393833"></span>
+            <strong>深石灰</strong>
+            <span>Dark Stone Gray</span>
+            <code>#393833</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#33322E"
+                aria-label="复制 深墨灰 #33322E">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#33322E"></span>
+            <strong>深墨灰</strong>
+            <span>Deep Ink Gray</span>
+            <code>#33322E</code>
+        </button>
+
+
+        <button type="button"
+                class="bds-neutral-name-swatch"
+                data-neutral-hex="#292824"
+                aria-label="复制 炭墨黑 #292824">
+            <span class="bds-neutral-name-color"
+                  style="background-color:#292824"></span>
+            <strong>炭墨黑</strong>
+            <span>Charcoal Black</span>
+            <code>#292824</code>
+        </button>
+
+    </div>
+    <p id="neutral-copy-status"
+       role="status"
+       aria-live="polite"></p>
+</section>
+
+<script id="bds-neutral-naming-interactions">
+(function () {
+    const section = document.getElementById(
+        "neutral-color-naming"
+    );
+    const status = document.getElementById(
+        "neutral-copy-status"
+    );
+
+    section.addEventListener("click", async function (event) {
+        const button = event.target.closest(
+            "[data-neutral-hex]"
+        );
+        if (!button) return;
+
+        const value = button.dataset.neutralHex;
+
+        try {
+            if (!navigator.clipboard) throw new Error();
+            await navigator.clipboard.writeText(value);
+            status.textContent = "已复制 " + value;
+        } catch (_) {
+            const field = document.createElement("textarea");
+            field.value = value;
+            field.style.position = "fixed";
+            field.style.opacity = "0";
+            section.appendChild(field);
+            field.select();
+
+            let copied = false;
+            try {
+                copied = document.execCommand("copy");
+            } catch (_) {}
+
+            field.remove();
+            status.textContent = copied
+                ? "已复制 " + value
+                : "请手动复制 " + value;
+        }
+    });
 })();
 </script>
 
