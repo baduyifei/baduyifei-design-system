@@ -1,4 +1,4 @@
-# Baduyifei Design System v0.6.0
+# Baduyifei Design System v0.7.0
 
 Minimum Viable Design System · 最小可行设计系统
 
@@ -45,6 +45,24 @@ Humanistic Minimalism · 人文极简主义
 
 ## 5. Components / 基础组件（建议基线）
 按钮（主、次、禁用、焦点）、链接、输入框、卡片、分隔线。主按钮使用 tx-3/bg-1；键盘焦点可见。错误状态需同时提供文字，不能只靠颜色。组件示例不是完整生产级组件库。
+
+## 6. Elevation / 层级与阴影
+
+采用独立 Elevation Tokens，深浅主题共用阴影参数。
+
+共享阴影基色：炭墨黑 Charcoal Black，`#292824`，
+RGB(41, 40, 36)。
+
+| Token | Value |
+|---|---|
+| `--elevation-shadow-rgb` | `41, 40, 36` |
+| `--shadow-none` | `none` |
+| `--shadow-sm` | `0 1px 2px rgba(var(--elevation-shadow-rgb), 0.06)` |
+| `--shadow-md` | `0 2px 8px rgba(var(--elevation-shadow-rgb), 0.12)` |
+| `--shadow-lg` | `0 4px 12px rgba(var(--elevation-shadow-rgb), 0.15)` |
+
+默认不使用阴影；需要表达层级时引用相应 Token。
+使用 `rgba()`，不依赖 `color-mix()`。
 
 ## 使用方式
 将 index.html 与 theme.css 放在同一目录，浏览器打开 index.html；无需服务器或依赖。应用通过 data-theme="light" 或 "dark" 切换。旧版 tx-1 与 tx-3 必须互换引用（破坏性变更）。

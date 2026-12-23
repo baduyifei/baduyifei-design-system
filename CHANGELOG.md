@@ -1,5 +1,19 @@
 # BDS Changelog
 
+## [v0.7.0] — 2026-12-23
+
+### Added
+
+- 新增 Elevation System（层级与阴影系统）。
+- 新增共享阴影基色 Token：`--elevation-shadow-rgb`。
+- 新增四级阴影 Token：`--shadow-none`、`--shadow-sm`、`--shadow-md`、`--shadow-lg`。
+- 深浅主题共用阴影参数，使用 `rgba()` 实现。
+
+### Unchanged
+
+- 原有色彩、字体、间距、圆角及主题映射保持不变。
+- 原有组件样式保持不变。
+
 ## [v0.6.0] — 2026-12-23
 
 ### Added
