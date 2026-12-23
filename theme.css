@@ -192,3 +192,178 @@ footer{padding-top:28px;color:var(--muted);font-size:14px}
   font-size: 11px;
   opacity: .8;
 }
+
+/* BDS v0.3.0 — Dual-theme Color Architecture */
+/* Historical representative time: 2026-12-23 11:36:00 UTC+8 */
+/* Historical palette reconstructed from conversation records. */
+
+:root {
+  --bds-v03-bg-1-light: #F8F8F7;
+  --bds-v03-bg-1-dark: #292824;
+  --bds-v03-bg-2-light: #EFEFEC;
+  --bds-v03-bg-2-dark: #33322E;
+  --bds-v03-bg-3-light: #E8E7E3;
+  --bds-v03-bg-3-dark: #393833;
+  --bds-v03-ui-1-light: #E3E2DE;
+  --bds-v03-ui-1-dark: #3E3D38;
+  --bds-v03-ui-2-light: #D5D4CF;
+  --bds-v03-ui-2-dark: #4C4A45;
+  --bds-v03-ui-3-light: #C4C2BC;
+  --bds-v03-ui-3-dark: #5E5C55;
+  --bds-v03-tx-3-light: #9B9992;
+  --bds-v03-tx-3-dark: #85827A;
+  --bds-v03-tx-2-light: #706E68;
+  --bds-v03-tx-2-dark: #C4C2BC;
+  --bds-v03-tx-1-light: #292824;
+  --bds-v03-tx-1-dark: #EFEFEC;
+  --bds-v03-red-soft: #C76B6B;
+  --bds-v03-red-deep: #A04747;
+  --bds-v03-orange-soft: #D97757;
+  --bds-v03-orange-deep: #A54D32;
+  --bds-v03-yellow-soft: #C9AC68;
+  --bds-v03-yellow-deep: #8A6B29;
+  --bds-v03-green-soft: #788C5D;
+  --bds-v03-green-deep: #52683B;
+  --bds-v03-cyan-soft: #6E9E96;
+  --bds-v03-cyan-deep: #39736B;
+  --bds-v03-blue-soft: #6A9BCC;
+  --bds-v03-blue-deep: #376C9F;
+  --bds-v03-purple-soft: #9B8BC7;
+  --bds-v03-purple-deep: #6E5B9E;
+  --bds-v03-magenta-soft: #C58FA6;
+  --bds-v03-magenta-deep: #995573;
+  --bds-v03-brown-soft: #A2846B;
+  --bds-v03-brown-deep: #795C44;
+}
+
+:root,
+[data-theme="light"] {
+  --bds-v03-bg-1: var(--bds-v03-bg-1-light);
+  --bds-v03-bg-2: var(--bds-v03-bg-2-light);
+  --bds-v03-bg-3: var(--bds-v03-bg-3-light);
+  --bds-v03-ui-1: var(--bds-v03-ui-1-light);
+  --bds-v03-ui-2: var(--bds-v03-ui-2-light);
+  --bds-v03-ui-3: var(--bds-v03-ui-3-light);
+  --bds-v03-tx-3: var(--bds-v03-tx-3-light);
+  --bds-v03-tx-2: var(--bds-v03-tx-2-light);
+  --bds-v03-tx-1: var(--bds-v03-tx-1-light);
+  --bds-v03-red: var(--bds-v03-red-deep);
+  --bds-v03-red-2: var(--bds-v03-red-soft);
+  --bds-v03-orange: var(--bds-v03-orange-deep);
+  --bds-v03-orange-2: var(--bds-v03-orange-soft);
+  --bds-v03-yellow: var(--bds-v03-yellow-deep);
+  --bds-v03-yellow-2: var(--bds-v03-yellow-soft);
+  --bds-v03-green: var(--bds-v03-green-deep);
+  --bds-v03-green-2: var(--bds-v03-green-soft);
+  --bds-v03-cyan: var(--bds-v03-cyan-deep);
+  --bds-v03-cyan-2: var(--bds-v03-cyan-soft);
+  --bds-v03-blue: var(--bds-v03-blue-deep);
+  --bds-v03-blue-2: var(--bds-v03-blue-soft);
+  --bds-v03-purple: var(--bds-v03-purple-deep);
+  --bds-v03-purple-2: var(--bds-v03-purple-soft);
+  --bds-v03-magenta: var(--bds-v03-magenta-deep);
+  --bds-v03-magenta-2: var(--bds-v03-magenta-soft);
+  --bds-v03-brown: var(--bds-v03-brown-deep);
+  --bds-v03-brown-2: var(--bds-v03-brown-soft);
+}
+
+[data-theme="dark"] {
+  --bds-v03-bg-1: var(--bds-v03-bg-1-dark);
+  --bds-v03-bg-2: var(--bds-v03-bg-2-dark);
+  --bds-v03-bg-3: var(--bds-v03-bg-3-dark);
+  --bds-v03-ui-1: var(--bds-v03-ui-1-dark);
+  --bds-v03-ui-2: var(--bds-v03-ui-2-dark);
+  --bds-v03-ui-3: var(--bds-v03-ui-3-dark);
+  --bds-v03-tx-3: var(--bds-v03-tx-3-dark);
+  --bds-v03-tx-2: var(--bds-v03-tx-2-dark);
+  --bds-v03-tx-1: var(--bds-v03-tx-1-dark);
+  --bds-v03-red: var(--bds-v03-red-soft);
+  --bds-v03-red-2: var(--bds-v03-red-deep);
+  --bds-v03-orange: var(--bds-v03-orange-soft);
+  --bds-v03-orange-2: var(--bds-v03-orange-deep);
+  --bds-v03-yellow: var(--bds-v03-yellow-soft);
+  --bds-v03-yellow-2: var(--bds-v03-yellow-deep);
+  --bds-v03-green: var(--bds-v03-green-soft);
+  --bds-v03-green-2: var(--bds-v03-green-deep);
+  --bds-v03-cyan: var(--bds-v03-cyan-soft);
+  --bds-v03-cyan-2: var(--bds-v03-cyan-deep);
+  --bds-v03-blue: var(--bds-v03-blue-soft);
+  --bds-v03-blue-2: var(--bds-v03-blue-deep);
+  --bds-v03-purple: var(--bds-v03-purple-soft);
+  --bds-v03-purple-2: var(--bds-v03-purple-deep);
+  --bds-v03-magenta: var(--bds-v03-magenta-soft);
+  --bds-v03-magenta-2: var(--bds-v03-magenta-deep);
+  --bds-v03-brown: var(--bds-v03-brown-soft);
+  --bds-v03-brown-2: var(--bds-v03-brown-deep);
+}
+
+/* Current v0.3.0 theme preview */
+
+#dual-theme-color-architecture {
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid var(--bds-v03-ui-1);
+  border-radius: 4px;
+  background: var(--bds-v03-bg-1);
+  color: var(--bds-v03-tx-1);
+}
+
+#dual-theme-color-architecture h3,
+#dual-theme-color-architecture h4 {
+  color: var(--bds-v03-tx-1);
+}
+
+#dual-theme-color-architecture .swatch {
+  background: var(--bds-v03-bg-2);
+  color: var(--bds-v03-tx-1);
+  border-color: var(--bds-v03-ui-1);
+}
+
+#dual-theme-color-architecture .name,
+#dual-theme-color-architecture .hex {
+  color: var(--bds-v03-tx-1);
+}
+
+#dual-theme-color-architecture .bds-v03-note {
+  color: var(--bds-v03-tx-2);
+  font-size: 12px;
+}
+
+#dual-theme-color-architecture .bds-v03-fixed {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 4px;
+  border: 1px solid var(--bds-v03-ui-1);
+}
+
+#dual-theme-color-architecture .bds-v03-light {
+  background: var(--bds-v03-bg-1-light);
+  color: var(--bds-v03-tx-1-light);
+}
+
+#dual-theme-color-architecture .bds-v03-dark {
+  background: var(--bds-v03-bg-1-dark);
+  color: var(--bds-v03-tx-1-dark);
+}
+
+#dual-theme-color-architecture .bds-v03-light h4,
+#dual-theme-color-architecture .bds-v03-light .name,
+#dual-theme-color-architecture .bds-v03-light .hex {
+  color: var(--bds-v03-tx-1-light);
+}
+
+#dual-theme-color-architecture .bds-v03-dark h4,
+#dual-theme-color-architecture .bds-v03-dark .name,
+#dual-theme-color-architecture .bds-v03-dark .hex {
+  color: var(--bds-v03-tx-1-dark);
+}
+
+#dual-theme-color-architecture .bds-v03-light .swatch {
+  background: var(--bds-v03-bg-2-light);
+  border-color: var(--bds-v03-ui-1-light);
+}
+
+#dual-theme-color-architecture .bds-v03-dark .swatch {
+  background: var(--bds-v03-bg-2-dark);
+  border-color: var(--bds-v03-ui-1-dark);
+}

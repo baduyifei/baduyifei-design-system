@@ -127,3 +127,58 @@ Token 命名及代码实现为后续整理形成。
 - 参考重建值主要依据相邻后续版本。
 - 不将参考重建值冒充为原始历史色值。
 - 尚未引入后续版本的九角色编号及正式色彩名称。
+
+## v0.3.0 — Dual-theme Color Architecture
+
+历史代表时间：2026-12-23 11:36:00 UTC+8。
+
+### Architecture
+
+- 9 个基础中性色角色。
+- Background / Interface / Text 各 3 个角色。
+- 9 种强调色，每种包含 Soft / Deep 两个变体。
+- 36 条色彩映射记录。
+- 每个主题提供 27 个语义色映射。
+
+### Neutral Colors
+
+| Role | Light | Dark |
+|---|---|---|
+| `bg-1` | `#F8F8F7` | `#292824` |
+| `bg-2` | `#EFEFEC` | `#33322E` |
+| `bg-3` | `#E8E7E3` | `#393833` |
+| `ui-1` | `#E3E2DE` | `#3E3D38` |
+| `ui-2` | `#D5D4CF` | `#4C4A45` |
+| `ui-3` | `#C4C2BC` | `#5E5C55` |
+| `tx-3` | `#9B9992` | `#85827A` |
+| `tx-2` | `#706E68` | `#C4C2BC` |
+| `tx-1` | `#292824` | `#EFEFEC` |
+
+### Accent Colors
+
+| Color | Soft | Deep |
+|---|---|---|
+| red | `#C76B6B` | `#A04747` |
+| orange | `#D97757` | `#A54D32` |
+| yellow | `#C9AC68` | `#8A6B29` |
+| green | `#788C5D` | `#52683B` |
+| cyan | `#6E9E96` | `#39736B` |
+| blue | `#6A9BCC` | `#376C9F` |
+| purple | `#9B8BC7` | `#6E5B9E` |
+| magenta | `#C58FA6` | `#995573` |
+| brown | `#A2846B` | `#795C44` |
+
+### Semantic Mapping
+
+- Light：强调色主要映射使用 Deep，次级映射使用 Soft。
+- Dark：强调色主要映射使用 Soft，次级映射使用 Deep。
+- tx-1 为主要文字，tx-3 为弱化文字。
+- 尚未引入 v0.6.0 的文字角色编号反转。
+
+### Implementation Boundary
+
+- 使用独立的 bds-v03 命名空间。
+- 保留此前历史色板及原有主题样式。
+- 新语义映射应用于 v0.3.0 展示区。
+- 全站旧组件迁移不在本次重建范围内。
+- 原始完整源码尚未找回。
